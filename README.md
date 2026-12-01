@@ -25,7 +25,7 @@ its icon. The app's own pages live in its own `<app>-site` repository.
 
 ## The repositories
 
-**Eleven, and the split is deliberate.** Five app repositories, private,
+**Thirteen, and the split is deliberate.** Six app repositories, private,
 where the code and the docs live; a public mirror for each, holding only the
 pages the public is meant to reach; and this one, which is the host itself.
 
@@ -36,8 +36,9 @@ pages the public is meant to reach; and this one, which is the host itself.
 | `wobblo` | no | **Wibblewall** — the live wallpaper, Android/Kotlin |
 | `verdict` | no | **Verdict** — the Play review-state watcher, Android/Kotlin. **Not on the developer page since 2026-11-18**; its own site and policy stay published |
 | `cauldoku` | no | **Cauldoku** — the potion logic puzzle, Flutter, `com.amaldavanau.cauldoku` |
-| `pin16-site`, `tintora-site`, `wobblo-site`, `verdict-site`, `cauldoku-site` | yes | A copy of that app's `site/`: the page about the app, and the privacy policy its listing links to |
-| `jqdevAM.github.io` | yes | This: the sellers files, Search Console's proof, and the developer page all four listings name |
+| `bellyquake` | no | **Bellyquake** — bright jiggly live wallpapers, Android/Kotlin, `com.amaldavanau.bellyquake` |
+| `pin16-site`, `tintora-site`, `wobblo-site`, `verdict-site`, `cauldoku-site`, `bellyquake-site` | yes | A copy of that app's `site/`: the page about the app, and the privacy policy its listing links to |
+| `jqdevAM.github.io` | yes | This: the sellers files, Search Console's proof, and the developer page all five listings name |
 
 The four apps are one body of work by one developer, and a decision taken in
 one — the ad network, the consent question, a sentence of policy, a default
